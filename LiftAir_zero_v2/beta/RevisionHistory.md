@@ -192,3 +192,6 @@
 - combine shared code across products
 - reduce ram usage with moving config file only partly at one time
 - remove duplicate files from combination
+
+### v1.3.0 _ 4:
+- reduce bootloader size check margin
