@@ -395,3 +395,10 @@
 - Enter Sleep mode in LZV2
 - sleep timer for LZV3
 - sleep timer for PV
+
+### v1.7.0 _ 3:
+- PV2: wdg feed to new tasks, integrate new ble module
+- change config file header to LiftAir, remove calibration data from config file, if eeprom is available as storrage
+- combine shared code across products
+- reduce ram usage with moving config file only partly at one time
+- remove duplicate files from combination
