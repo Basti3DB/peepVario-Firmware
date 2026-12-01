@@ -417,3 +417,7 @@
 - Measrue µC sleep time
 - opt out sleep time measure metric
 - chore: bump firmware minor versions
+
+### v1.8.0 _ 2:
+- fix peepvario update ready response
+- fix audio tone delay due to sensor delay
