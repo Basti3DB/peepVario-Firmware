@@ -1,2 +1,14 @@
 # Peep Vario beta Firmware
 
+
+### v1.7.0 _ 1:
+- add PV2 to CD chain
+- reduce USB task awake time, when not active
+- reduce multiple audio calculations when not needed
+- reduce display calculations
+- improve BLE telemetry handling with interrupts, fix data transmits on PeepVario bluetooth modules
+- reduce snapshot calculation of thermal estimator
+- improve GPS UART RX
+- Measrue µC sleep time
+- opt out sleep time measure metric
+- chore: bump firmware minor versions
