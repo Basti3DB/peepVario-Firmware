@@ -16,3 +16,7 @@
 ### v1.7.0 _ 2:
 - fix peepvario update ready response
 - fix audio tone delay due to sensor delay
+
+### v1.7.0 _ 3:
+- add rtk tool calls
+- fix#2 peepvario v2 update ready response
