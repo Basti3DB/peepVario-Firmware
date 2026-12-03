@@ -425,3 +425,6 @@
 ### v1.8.0 _ 3:
 - add rtk tool calls
 - fix#2 peepvario v2 update ready response
+
+### v1.8.0 _ 4:
+- faster BLE data transfer
