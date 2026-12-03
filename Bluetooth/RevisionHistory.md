@@ -59,3 +59,8 @@ R1
 * Production App-only BIN: LiftAir_BLE_App_v153.bin
 * Source: https://github.com/Basti3DB/peepVario-dev-NRF/commit/9d5119b52cbce1daa39a3e279534394a74a466fb
 * Build and host tests: https://github.com/Basti3DB/peepVario-dev-NRF/actions/runs/47127629403
+
+### v1.6.0:
+* Production App-only BIN: LiftAir_BLE_App_v160.bin
+* Source: https://github.com/Basti3DB/peepVario-dev-NRF/commit/10ecc6635f82c90d9dc498533737dc5deb020882
+* Build and host tests: https://github.com/Basti3DB/peepVario-dev-NRF/actions/runs/47150132428
