@@ -23,3 +23,7 @@
 
 ### v1.7.0 _ 4:
 - faster BLE data transfer
+
+### v1.7.0 _ 5:
+- PV2 bootloader version v144
+- enable IN-APP bootloader updater in PV2
