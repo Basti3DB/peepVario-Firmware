@@ -27,3 +27,6 @@
 ### v1.7.0 _ 5:
 - PV2 bootloader version v144
 - enable IN-APP bootloader updater in PV2
+
+### v1.7.0 _ 6:
+- Fix sensor log host tests without Matplotlib
