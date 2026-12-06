@@ -225,3 +225,6 @@
 
 ### v1.4.0 _ 6:
 - Fix sensor log host tests without Matplotlib
+
+### v1.4.0 _ 7:
+- fix nrf transmit flow control
