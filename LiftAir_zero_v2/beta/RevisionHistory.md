@@ -228,3 +228,8 @@
 
 ### v1.4.0 _ 7:
 - fix nrf transmit flow control
+
+### v1.4.1 _ 1:
+- Add Model typecheck to bootloader
+- Add nrf bootloader update
+- allow even higher baudrate for nrf module
