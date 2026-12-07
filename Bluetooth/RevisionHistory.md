@@ -79,3 +79,8 @@ R1
 * Production bootloader update BIN (stream via app command 0x27): Bootloader/LiftAir_BLE_Bootloader_v040.bin
 * Source: https://github.com/Basti3DB/peepVario-dev-NRF/commit/2d5e72e0356a32e90b39533c47859845e2cfa0d8
 * Build and host tests: https://github.com/Basti3DB/peepVario-dev-NRF/actions/runs/47877907106
+
+### v1.7.1:
+* Production App-only BIN: LiftAir_BLE_App_v171.bin
+* Source: https://github.com/Basti3DB/peepVario-dev-NRF/commit/5efae4e1ecac96654415b9d892c7185514d94d73
+* Build and host tests: https://github.com/Basti3DB/peepVario-dev-NRF/actions/runs/47891008344
