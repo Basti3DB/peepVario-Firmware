@@ -92,3 +92,14 @@ R2
 - faster BLE data transfer
 - PV2 bootloader version v144
 - enable IN-APP bootloader updater in PV2
+
+### v1.4.2:
+- optional sensor snapshot logging
+- add sensorlogging to capabilities
+- update simulation to match new sensorlogging data
+- Fix sensor log host tests without Matplotlib
+- fix nrf transmit flow control
+- Add Model typecheck to bootloader
+- Add nrf bootloader update
+- allow even higher baudrate for nrf module
+- add reboot after bluetooth update
