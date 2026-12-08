@@ -38,3 +38,6 @@
 - Add Model typecheck to bootloader
 - Add nrf bootloader update
 - allow even higher baudrate for nrf module
+
+### v1.7.1 _ 2:
+- add reboot after bluetooth update
