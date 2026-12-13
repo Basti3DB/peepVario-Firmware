@@ -236,3 +236,9 @@
 
 ### v1.4.2 _ 1:
 - add reboot after bluetooth update
+
+### v1.5.0 _ 1:
+- Build optimizer into simulator
+- revert params for sim
+- new audio generation (active harmonic depression)
+- adapt audio dma for LZV2 products; reduce temperature reading rate from IMU; improove cpu load while waiting for SD card buisy; up minor versions for every product
