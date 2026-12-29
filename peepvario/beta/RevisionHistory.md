@@ -459,3 +459,6 @@
 ### v1.9.0 _ 3:
 - PV2 BL: send ready ack multiple times
 - PV2: fix update reset-power hold
+
+### v1.9.0 _ 4:
+- Bump PV1 bootloader version to 1.4.5
