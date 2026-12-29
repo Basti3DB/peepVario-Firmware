@@ -276,3 +276,15 @@ R1
 - faster BLE data transfer
 - PV2 bootloader version v144
 - enable IN-APP bootloader updater in PV2
+
+### v1.9.0:
+- Build optimizer into simulator
+- revert params for sim
+- new audio generation (active harmonic depression)
+- adapt audio dma for LZV2 products; reduce temperature reading rate from IMU; improove cpu load while waiting for SD card buisy; up minor versions for every product
+- lower audio improvements to 50Hz
+- remove uneccessary CI builds from GH runner
+- update tests
+- PV2 BL: send ready ack multiple times
+- PV2: fix update reset-power hold
+- Bump PV1 bootloader version to 1.4.5
