@@ -50,3 +50,7 @@
 
 ### v1.8.0 _ 2:
 - update tests
+
+### v1.8.0 _ 3:
+- PV2 BL: send ready ack multiple times
+- PV2: fix update reset-power hold
